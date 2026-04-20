@@ -1,0 +1,5 @@
+Flask
+gunicorn
+bcrypt
+pymongo
+textblob
